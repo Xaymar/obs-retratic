@@ -146,8 +146,12 @@ You really wish you didn't go wandering in the forest. A dark mode theme with si
 Requires OBS Studio 30 or newer (tested against the 33.0 theme format). Download the file for your system from the [releases](https://github.com/Xaymar/obs-retratic/releases), then:
 
 - **Windows**: run `retratic-<version>-windows.exe`. It installs for your user only, no administrator rights needed.
-- **MacOS**: open `retratic-<version>-macos.pkg`; it installs for your user only. The package isn't signed yet, so if macOS refuses to open it, right-click it and choose *Open*.
-- **Linux**: extract `retratic-<version>-linux.tar.gz` and run `./retratic/install.sh`. For the OBS Studio Flatpak, run `./retratic/install.sh --flatpak` instead.
+- **MacOS and Linux**: paste this into a terminal. It downloads the latest release and installs it for your user only, no administrator rights needed:
+  ```sh
+  t=$(curl -fsSLI -o /dev/null -w '%{url_effective}' https://github.com/Xaymar/obs-retratic/releases/latest) && t=${t##*/} && d=$(mktemp -d) && curl -fsSL "https://github.com/Xaymar/obs-retratic/releases/download/$t/retratic-${t#v}.tar.gz" | tar -xz -C "$d" && sh "$d/retratic/install.sh"
+  ```
+  Or extract `retratic-<version>.tar.gz` yourself and run `sh retratic/install.sh`. For the OBS Studio Flatpak on Linux, add `--flatpak`.
+- **MacOS (package)**: `retratic-<version>-macos.pkg` also installs for your user only, but it isn't signed, so macOS asks for an administrator to approve it under *System Settings > Privacy & Security > Open Anyway*.
 
 Afterwards:
 1. Restart OBS Studio.
@@ -160,8 +164,7 @@ Afterwards:
 1. Stop OBS Studio.
 2. Remove the theme:
     - On *Windows*: uninstall *Retratic for OBS Studio* from *Settings > Apps*.
-    - On *MacOS*: remove `Retratic.obt`, the `Retratic_*.ovt` files and the `Retratic` folder from `~/Library/Application Support/obs-studio/themes/`.
-    - On *Linux*: run `./retratic/install.sh --uninstall` (add `--flatpak` for the Flatpak).
+    - On *MacOS* and *Linux*: run `sh retratic/install.sh --uninstall` from the extracted archive (add `--flatpak` for the Flatpak). On *MacOS* you can also remove `Retratic.obt`, the `Retratic_*.ovt` files and the `Retratic` folder from `~/Library/Application Support/obs-studio/themes/` yourself.
 3. Start OBS Studio.
 4. ???
 5. Profit.

@@ -69,7 +69,8 @@ jobs:
           name: macos
           path: installers/*.pkg
 
-  linux:
+  # Linux and macOS: the theme plus install.sh.
+  archive:
     needs: theme
     runs-on: ubuntu-latest
     steps:
@@ -80,17 +81,17 @@ jobs:
           path: package/retratic/themes/
       - name: Build archive
         run: |
-          cp installer/linux/install.sh package/retratic/
+          cp installer/unix/install.sh package/retratic/
           chmod +x package/retratic/install.sh
           mkdir -p installers
-          tar -czf "installers/retratic-${{ needs.theme.outputs.version }}-linux.tar.gz" -C package retratic
+          tar -czf "installers/retratic-${{ needs.theme.outputs.version }}.tar.gz" -C package retratic
       - uses: actions/upload-artifact@v4
         with:
-          name: linux
+          name: archive
           path: installers/*.tar.gz
 
   release:
-    needs: [theme, windows, macos, linux]
+    needs: [theme, windows, macos, archive]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4

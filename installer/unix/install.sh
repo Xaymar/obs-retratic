@@ -1,20 +1,24 @@
 #!/bin/sh
-# Retratic theme installer for OBS Studio on Linux (per user, no root needed).
+# Retratic theme installer for OBS Studio on Linux and macOS (per user, no root needed).
 #
-#   ./install.sh               install for the normal OBS Studio package
-#   ./install.sh --flatpak     install for the OBS Studio Flatpak (com.obsproject.Studio)
+#   ./install.sh               install for OBS Studio
+#   ./install.sh --flatpak     install for the OBS Studio Flatpak on Linux (com.obsproject.Studio)
 #   ./install.sh --uninstall   remove the theme (combine with --flatpak for the Flatpak)
 set -eu
 
 here=$(cd "$(dirname "$0")" && pwd)
-config="${XDG_CONFIG_HOME:-$HOME/.config}"
+if [ "$(uname -s)" = "Darwin" ]; then
+	config="$HOME/Library/Application Support"
+else
+	config="${XDG_CONFIG_HOME:-$HOME/.config}"
+fi
 uninstall=0
 
 for arg in "$@"; do
 	case "$arg" in
 		--flatpak) config="$HOME/.var/app/com.obsproject.Studio/config" ;;
 		--uninstall) uninstall=1 ;;
-		-h|--help) sed -n '2,7p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+		-h|--help) sed -n '2,6p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
 		*) echo "Unknown option: $arg" >&2; exit 1 ;;
 	esac
 done
