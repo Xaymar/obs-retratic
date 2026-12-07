@@ -1,8 +1,44 @@
 # Retratic, a custom Theme for OBS® Studio
-`Retratic` is a "retro quadratic" theme with a focus on being clean and unified in how it looks. Visual elements have all had their size unified, and have a clearly distinguished color from other elements, providing better visual guidance with simple UI elements. It comes in 15 color Styles, listed below, and follows OBS Studio's *Font Size* and *Density* settings.
+`Retratic` is a "retro quadratic" theme with a focus on being clean and unified in how it looks. Visual elements have all had their size unified, and have a clearly distinguished color from other elements, providing better visual guidance with simple UI elements. It comes in 15 color Styles, listed below, and follows OBS Studio's *Font Size* and *Density* settings. Retratic offers several color styles which target different users and situations.
 
-## Styles
-Retratic offers several color styles which target different users and situations. 
+## Light Styles
+### Desert Dunes
+The sun is unforgiving. A light mode theme with sandy desert colors.
+
+<table>
+<tr>
+<td><img src="media/desert-dunes/main.webp?raw=true" style="width: 400px;"/>
+</td><td><img src="media/desert-dunes/settings.webp?raw=true" style="width: 400px;"/></td></tr>
+</table>
+
+### Frostbite
+It's a blizzard out here. A light mode theme with white-ish blue background and icy highlights.
+
+<table>
+<tr>
+<td><img src="media/frostbite/main.webp?raw=true" style="width: 400px;"/>
+</td><td><img src="media/frostbite/settings.webp?raw=true" style="width: 400px;"/></td></tr>
+</table>
+
+### Sakura Season
+Watch the leaves fall in peace. A light mode theme with white-pink-ish colors similar to Sakura leaves.
+
+<table>
+<tr>
+<td><img src="media/sakura-season/main.webp?raw=true" style="width: 400px;"/>
+</td><td><img src="media/sakura-season/settings.webp?raw=true" style="width: 400px;"/></td></tr>
+</table>
+
+### Spring Meadow
+Lie down in the grass and watch the clouds drift by. A light mode theme in soft, leafy pistachio greens.
+
+<table>
+<tr>
+<td><img src="media/spring-meadow/main.webp?raw=true" style="width: 400px;"/>
+</td><td><img src="media/spring-meadow/settings.webp?raw=true" style="width: 400px;"/></td></tr>
+</table>
+
+## Dark Styles
 
 ### Autumn Woods
 Relax in the park and watch the leaves fall off the trees. A dark mode theme with the brownish red and orange look common to fall.
@@ -11,15 +47,6 @@ Relax in the park and watch the leaves fall off the trees. A dark mode theme wit
 <tr>
 <td><img src="media/autumn-woods/main.webp?raw=true" style="width: 400px;"/>
 </td><td><img src="media/autumn-woods/settings.webp?raw=true" style="width: 400px;"/></td></tr>
-</table>
-
-### Desert Dunes
-The sun is unforgiving. A light mode theme with sandy desert colors.
-
-<table>
-<tr>
-<td><img src="media/desert-dunes/main.webp?raw=true" style="width: 400px;"/>
-</td><td><img src="media/desert-dunes/settings.webp?raw=true" style="width: 400px;"/></td></tr>
 </table>
 
 ### Druid's Camp
@@ -38,15 +65,6 @@ The hammers are swinging and the metal is flowing. A dark mode theme for the dwa
 <tr>
 <td><img src="media/ember-forge/main.webp?raw=true" style="width: 400px;"/>
 </td><td><img src="media/ember-forge/settings.webp?raw=true" style="width: 400px;"/></td></tr>
-</table>
-
-### Frostbite
-It's a blizzard out here. A light mode theme with white-ish blue background and icy highlights.
-
-<table>
-<tr>
-<td><img src="media/frostbite/main.webp?raw=true" style="width: 400px;"/>
-</td><td><img src="media/frostbite/settings.webp?raw=true" style="width: 400px;"/></td></tr>
 </table>
 
 ### Night Sky
@@ -83,24 +101,6 @@ Looks expensive but you know it's not real. A dark mode theme that emits a feeli
 <tr>
 <td><img src="media/royal-court/main.webp?raw=true" style="width: 400px;"/>
 </td><td><img src="media/royal-court/settings.webp?raw=true" style="width: 400px;"/></td></tr>
-</table>
-
-### Sakura Season
-Watch the leaves fall in peace. A light mode theme with white-pink-ish colors similar to Sakura leaves.
-
-<table>
-<tr>
-<td><img src="media/sakura-season/main.webp?raw=true" style="width: 400px;"/>
-</td><td><img src="media/sakura-season/settings.webp?raw=true" style="width: 400px;"/></td></tr>
-</table>
-
-### Spring Meadow
-Lie down in the grass and watch the clouds drift by. A light mode theme in soft, leafy pistachio greens.
-
-<table>
-<tr>
-<td><img src="media/spring-meadow/main.webp?raw=true" style="width: 400px;"/>
-</td><td><img src="media/spring-meadow/settings.webp?raw=true" style="width: 400px;"/></td></tr>
 </table>
 
 ### Synthwave
