@@ -1,5 +1,5 @@
 # Retratic, a custom Theme for OBS® Studio
-`Retratic` is a "retro quadratic" theme with a focus on being clean and unified in how it looks. Visual elements have all had their size unified, and have a clearly distinguished color from other elements, providing better visual guidance with simple UI elements. It comes in 14 color Styles, listed below, and follows OBS Studio's *Font Size* and *Density* settings.
+`Retratic` is a "retro quadratic" theme with a focus on being clean and unified in how it looks. Visual elements have all had their size unified, and have a clearly distinguished color from other elements, providing better visual guidance with simple UI elements. It comes in 15 color Styles, listed below, and follows OBS Studio's *Font Size* and *Density* settings.
 
 ## Styles
 Retratic offers several color styles which target different users and situations. 
@@ -92,6 +92,15 @@ Watch the leaves fall in peace. A light mode theme with white-pink-ish colors si
 <tr>
 <td><img src="media/sakura-season/main.webp?raw=true" style="width: 400px;"/>
 </td><td><img src="media/sakura-season/settings.webp?raw=true" style="width: 400px;"/></td></tr>
+</table>
+
+### Spring Meadow
+Lie down in the grass and watch the clouds drift by. A light mode theme in soft, leafy pistachio greens.
+
+<table>
+<tr>
+<td><img src="media/spring-meadow/main.webp?raw=true" style="width: 400px;"/>
+</td><td><img src="media/spring-meadow/settings.webp?raw=true" style="width: 400px;"/></td></tr>
 </table>
 
 ### Synthwave
