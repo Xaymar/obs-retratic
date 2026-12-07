@@ -97,6 +97,33 @@ VolumeMeter {
 	qproperty-majorTickColor: yuv709cc($theme-color-fg, $theme-layer3-fg-lum * $theme-disabled-fg-lum, $theme-layer3-fg-sat);
 	qproperty-minorTickColor: yuv709cc($theme-color-accent, $theme-layer5-bg-lum, $theme-layer5-bg-sat);
 	font-size: var(--font_small);
+
+	// Levels keep their meaning (green, yellow, red) in every style; the unlit part fades them into the background.
+	$meter-bg: yuv709cc($theme-color-bg, $theme-layer1-bg-lum, $theme-layer1-bg-sat);
+	$meter-nominal: rgb(40, 189, 40);
+	$meter-warning: rgb(249, 209, 6);
+	$meter-error: rgb(237, 28, 28);
+	qproperty-foregroundNominalColor: $meter-nominal;
+	qproperty-foregroundWarningColor: $meter-warning;
+	qproperty-foregroundErrorColor: $meter-error;
+	qproperty-backgroundNominalColor: color.mix($meter-nominal, $meter-bg, 35%);
+	qproperty-backgroundWarningColor: color.mix($meter-warning, $meter-bg, 35%);
+	qproperty-backgroundErrorColor: color.mix($meter-error, $meter-bg, 35%);
+	qproperty-magnitudeColor: yuv709cc($theme-color-fg, $theme-layer0-fg-lum, $theme-layer0-fg-sat);
+
+	// Muted or inactive sources: the theme's disabled color, faintly tinted so the zones stay readable.
+	$meter-disabled: yuv709cc($theme-color-fg, $theme-layer3-fg-lum * $theme-disabled-fg-lum, $theme-layer3-fg-sat * $theme-disabled-fg-sat);
+	// Near-white light styles (Frostbite, Sakura Season) would pull the tints into pastels, so the
+	// base keeps at least Spring Meadow's saturation and pulls towards the style's own color instead.
+	$meter-disabled-bg: yuv709cc($theme-color-bg, $theme-layer2-bg-lum, math.max($theme-layer2-bg-sat, .45));
+	// Pulled part of the way into the background, so muted levels stay quiet on light styles too.
+	$meter-disabled-fg: color.mix($meter-disabled, $meter-disabled-bg, 60%);
+	qproperty-foregroundNominalColorDisabled: color.mix($meter-nominal, $meter-disabled-fg, 20%);
+	qproperty-foregroundWarningColorDisabled: color.mix($meter-warning, $meter-disabled-fg, 20%);
+	qproperty-foregroundErrorColorDisabled: color.mix($meter-error, $meter-disabled-fg, 20%);
+	qproperty-backgroundNominalColorDisabled: color.mix($meter-nominal, $meter-disabled-bg, 15%);
+	qproperty-backgroundWarningColorDisabled: color.mix($meter-warning, $meter-disabled-bg, 15%);
+	qproperty-backgroundErrorColorDisabled: color.mix($meter-error, $meter-disabled-bg, 15%);
 }
 
 // Horizontal mixer rows: name + dB, then [mute | slider] and [monitor | meter].
