@@ -36,6 +36,10 @@ QPushButton.btn-monitor {
 	&:pressed {
 		background-color: yuv709cc($theme-color-accent, $theme-layer5-bg-lum * $theme-pressed-lum, $theme-layer5-bg-sat * $theme-pressed-sat);
 	}
+	// They're checkable too: drop the checkmark QPushButton:checked draws, the icon shows the state.
+	&:checked {
+		image: $image-zero;
+	}
 }
 // OBS toggles a "checked" class on these instead of using :checked.
 QPushButton.btn-mute {
