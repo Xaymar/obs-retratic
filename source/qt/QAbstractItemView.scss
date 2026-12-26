@@ -1,0 +1,14 @@
+// Selected rows in lists, trees and tables (scenes, sources, settings pages).
+// Without this, Qt's Windows style draws an unfocused selection as only a faint outline, so the
+// selected scene or source seems to lose its selection whenever another widget has focus.
+QAbstractItemView::item:selected {
+	// Unfocused: a step quieter (the button color), but still clearly selected.
+	background-color: yuv709cc($theme-color-accent, $theme-layer5-bg-lum, $theme-layer5-bg-sat);
+	color: yuv709cc($theme-color-accent-fg, $theme-layer5-fg-lum, $theme-layer5-fg-sat);
+
+	// Focused. (Sass can't parse Qt's ":!active", so the unfocused look is the base instead.)
+	&:active {
+		background-color: yuv709cc($theme-color-accent, $theme-layer6-bg-lum, $theme-layer6-bg-sat);
+		color: yuv709cc($theme-color-accent-fg, $theme-layer6-fg-lum, $theme-layer6-fg-sat);
+	}
+}
